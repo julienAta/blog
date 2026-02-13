@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* ⚠️ Tailwind v4 uses CSS Cascade Layers.
+   All custom base styles MUST go inside @layer base { }.
+   NEVER write bare * { } or body { } outside a layer —
+   it silently overrides Tailwind utilities (p-*, m-*, mx-auto, etc.). */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
